@@ -5,7 +5,7 @@ class CalculatorTest {
     @Test
     void TestDivideCorrect() {
         Calculator calculator = new Calculator();
-        assertEquals(20, calculator.divide(140, 7));
+        assertEquals(11, calculator.divide(77, 7));
     }
 
     @Test
